@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contáctanos para adopción, donaciones, voluntariado o cualquier consulta. Estamos aquí para ayudarte.">
+    <title>Contacto - Patitas Felices</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">🐾 Patitas Felices</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-toggle-label">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="navbar-nav">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="adoptar.html">Adoptar</a></li>
+                <li><a href="contacto.html" class="active">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Contáctanos</h1>
+                <p class="tagline">Estamos aquí para responder tus preguntas</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Info Cards -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="contact-info">
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📧</div>
+                    <h3 class="contact-info-title">Correo Electrónico</h3>
+                    <p class="contact-info-text">
+                        <a href="mailto:info@patitasfelices.org">info@patitasfelices.org</a>
+                    </p>
+                    <p class="contact-info-text" style="font-size: 0.9rem; margin-top: 0.5rem;">
+                        Respondemos en 24-48 horas
+                    </p>
+                </div>
+                
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📱</div>
+                    <h3 class="contact-info-title">Teléfono</h3>
+                    <p class="contact-info-text">
+                        <a href="tel:+56912345678">+56 9 1234 5678</a>
+                    </p>
+                    <p class="contact-info-text" style="font-size: 0.9rem; margin-top: 0.5rem;">
+                        Lun-Vie: 9:00 - 18:00
+                    </p>
+                </div>
+                
+                <div class="contact-info-item">
+                    <div class="contact-info-icon">📍</div>
+                    <h3 class="contact-info-title">Dirección</h3>
+                    <p class="contact-info-text">
+                        Av. Libertador 1234<br>
+                        Santiago, Chile
+                    </p>
+                    <p class="contact-info-text" style="font-size: 0.9rem; margin-top: 0.5rem;">
+                        Visitas con cita previa
+                    </p>
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="text-center mt-5">
+                <h3 style="margin-bottom: 1.5rem;">Síguenos en Redes Sociales</h3>
+                <div class="social-media">
+                    <a href="#" class="social-link" aria-label="Facebook" style="width: 60px; height: 60px; font-size: 1.5rem;">📘</a>
+                    <a href="#" class="social-link" aria-label="Instagram" style="width: 60px; height: 60px; font-size: 1.5rem;">📷</a>
+                    <a href="#" class="social-link" aria-label="Twitter" style="width: 60px; height: 60px; font-size: 1.5rem;">🐦</a>
+                    <a href="#" class="social-link" aria-label="WhatsApp" style="width: 60px; height: 60px; font-size: 1.5rem;">💬</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-title">
+                <h2>Envíanos un Mensaje</h2>
+            </div>
+            <p class="section-subtitle">
+                Completa el formulario y nos pondremos en contacto contigo lo antes posible. Los campos marcados con * son obligatorios.
+            </p>
+            
+            <form class="contact-form" action="#" method="post">
+                <div class="row">
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label for="nombre" class="form-label required">Nombre</label>
+                            <input 
+                                type="text" 
+                                id="nombre" 
+                                name="nombre" 
+                                class="form-control" 
+                                placeholder="Tu nombre"
+                                required
+                                minlength="2"
+                            >
+                            <span class="form-error">Por favor ingresa tu nombre</span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label for="apellidos" class="form-label required">Apellidos</label>
+                            <input 
+                                type="text" 
+                                id="apellidos" 
+                                name="apellidos" 
+                                class="form-control" 
+                                placeholder="Tus apellidos"
+                                required
+                                minlength="2"
+                            >
+                            <span class="form-error">Por favor ingresa tus apellidos</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label for="ciudad" class="form-label required">Ciudad</label>
+                            <input 
+                                type="text" 
+                                id="ciudad" 
+                                name="ciudad" 
+                                class="form-control" 
+                                placeholder="Tu ciudad"
+                                required
+                                minlength="2"
+                            >
+                            <span class="form-error">Por favor ingresa tu ciudad</span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label for="email" class="form-label required">Correo Electrónico</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                class="form-control" 
+                                placeholder="tu@email.com"
+                                required
+                            >
+                            <span class="form-error">Por favor ingresa un correo válido</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label for="telefono" class="form-label required">Teléfono</label>
+                            <input 
+                                type="tel" 
+                                id="telefono" 
+                                name="telefono" 
+                                class="form-control" 
+                                placeholder="+56 9 1234 5678"
+                                required
+                                pattern="[+]?[0-9\s-]+"
+                            >
+                            <span class="form-error">Por favor ingresa un teléfono válido</span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label for="tipo-consulta" class="form-label required">Tipo de Consulta</label>
+                            <select 
+                                id="tipo-consulta" 
+                                name="tipo-consulta" 
+                                class="form-control"
+                                required
+                            >
+                                <option value="">Selecciona una opción</option>
+                                <option value="adopcion">Adopción</option>
+                                <option value="donacion">Donación</option>
+                                <option value="voluntariado">Voluntariado</option>
+                                <option value="informacion">Información General</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                            <span class="form-error">Por favor selecciona un tipo de consulta</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje" class="form-label required">Mensaje</label>
+                    <textarea 
+                        id="mensaje" 
+                        name="mensaje" 
+                        class="form-control" 
+                        placeholder="Cuéntanos cómo podemos ayudarte..."
+                        required
+                        minlength="10"
+                    ></textarea>
+                    <span class="form-error">Por favor ingresa un mensaje (mínimo 10 caracteres)</span>
+                </div>
+
+                <div class="form-group">
+                    <button type="submit" class="btn btn-primary btn-large" style="width: 100%;">
+                        Enviar Mensaje
+                    </button>
+                </div>
+
+                <p class="text-center" style="color: var(--text-light); font-size: 0.9rem; margin-top: 1rem;">
+                    Al enviar este formulario, aceptas que usemos tu información para contactarte respecto a tu consulta.
+                </p>
+            </form>
+
+            <!-- Example of form states (for demonstration) -->
+            <div style="margin-top: 4rem; padding: 2rem; background-color: var(--bg-white); border-radius: var(--radius-lg);">
+                <h3 style="text-align: center; margin-bottom: 2rem;">Ejemplos de Estados del Formulario</h3>
+                <p style="text-align: center; color: var(--text-light); margin-bottom: 2rem;">
+                    A continuación se muestran ejemplos visuales de cómo se verían los campos con validación:
+                </p>
+                
+                <div class="row">
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label class="form-label required">Campo con Error</label>
+                            <input 
+                                type="text" 
+                                class="form-control error" 
+                                value=""
+                                placeholder="Campo vacío o inválido"
+                            >
+                            <span class="form-error" style="display: block;">Este campo es obligatorio</span>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <div class="form-group">
+                            <label class="form-label required">Campo Válido</label>
+                            <input 
+                                type="text" 
+                                class="form-control success" 
+                                value="Información correcta"
+                                readonly
+                            >
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label required">Email con Error</label>
+                    <input 
+                        type="email" 
+                        class="form-control error" 
+                        value="correo-invalido"
+                        placeholder="ejemplo@incorrecto"
+                    >
+                    <span class="form-error" style="display: block;">Por favor ingresa un correo electrónico válido</span>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label required">Email Válido</label>
+                    <input 
+                        type="email" 
+                        class="form-control success" 
+                        value="usuario@ejemplo.com"
+                        readonly
+                    >
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="section-title">
+                <h2>Preguntas Frecuentes</h2>
+            </div>
+            <div class="row">
+                <div class="col-6">
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <div class="card-body">
+                            <h3 class="card-title">¿Cuál es el costo de adopción?</h3>
+                            <p class="card-text">
+                                La adopción tiene un costo simbólico que cubre parte de los gastos médicos del animal (vacunas, esterilización, desparasitación). 
+                                El monto varía según el tamaño y edad del animal.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <div class="card-body">
+                            <h3 class="card-title">¿Puedo devolver un animal adoptado?</h3>
+                            <p class="card-text">
+                                Entendemos que las circunstancias pueden cambiar. Si no puedes continuar cuidando al animal, 
+                                nos comprometemos a recibirlo de vuelta para encontrarle un nuevo hogar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <div class="card-body">
+                            <h3 class="card-title">¿Hacen seguimiento post-adopción?</h3>
+                            <p class="card-text">
+                                Sí, realizamos seguimiento durante los primeros 3 meses para asegurarnos de que la adopción sea exitosa 
+                                y el animal esté bien adaptado a su nuevo hogar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="card" style="margin-bottom: 1.5rem;">
+                        <div class="card-body">
+                            <h3 class="card-title">¿Cómo puedo ser voluntario?</h3>
+                            <p class="card-text">
+                                Llena el formulario de contacto seleccionando "Voluntariado" como tipo de consulta. 
+                                Te contactaremos para explicarte las diferentes formas en que puedes ayudar.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div>
+                    <div class="footer-brand">🐾 Patitas Felices</div>
+                    <div class="footer-info">
+                        <p>&copy; 2024 Fundación Patitas Felices</p>
+                        <p>Todos los derechos reservados</p>
+                    </div>
+                </div>
+                <div class="footer-info">
+                    <p><strong>Contacto</strong></p>
+                    <p>📧 <a href="mailto:info@patitasfelices.org">info@patitasfelices.org</a></p>
+                    <p>📱 +56 9 1234 5678</p>
+                </div>
+                <div>
+                    <p><strong>Síguenos</strong></p>
+                    <div class="social-media">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Desarrollado con ❤️ por el equipo de Patitas Felices</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
