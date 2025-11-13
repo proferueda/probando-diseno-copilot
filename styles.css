@@ -1,0 +1,976 @@
+/* ============================================
+   Fundación Patitas Felices - Stylesheet
+   HTML5 + CSS3 (Pure CSS, No JavaScript)
+   Mobile-first, WCAG AA compliant
+   ============================================ */
+
+/* ============================================
+   CSS Custom Properties (Variables)
+   Warm color palette for animal foundation
+   ============================================ */
+:root {
+  /* Primary warm colors */
+  --color-primary: #FF9966; /* Warm coral */
+  --color-primary-light: #FFCC99; /* Light peach */
+  --color-primary-dark: #CC6633; /* Dark terracotta */
+  
+  /* Secondary colors */
+  --color-secondary: #FFB380; /* Soft orange */
+  --color-secondary-light: #FFE5CC; /* Very light peach */
+  
+  /* Neutral colors */
+  --color-text: #333333; /* Dark gray for text */
+  --color-text-light: #666666; /* Medium gray */
+  --color-background: #FFFFFF; /* White background */
+  --color-background-alt: #FFF5EB; /* Warm off-white */
+  
+  /* Accent colors */
+  --color-success: #4CAF50; /* Green for adopted pets */
+  --color-border: #E0E0E0; /* Light gray borders */
+  
+  /* Typography */
+  --font-primary: 'Poppins', sans-serif;
+  --font-secondary: 'Open Sans', sans-serif;
+  
+  /* Spacing scale */
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2rem;
+  --space-xl: 3rem;
+  --space-xxl: 4rem;
+  
+  /* Border radius */
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  
+  /* Container widths */
+  --container-sm: 540px;
+  --container-md: 768px;
+  --container-lg: 1024px;
+  --container-xl: 1200px;
+  
+  /* Transitions */
+  --transition-fast: 0.2s ease-in-out;
+  --transition-normal: 0.3s ease-in-out;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --shadow-lg: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* ============================================
+   Google Fonts Import
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+/* ============================================
+   CSS Reset & Base Styles
+   ============================================ */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--color-text);
+  background-color: var(--color-background);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Main content should grow to push footer down */
+main {
+  flex: 1;
+}
+
+/* ============================================
+   Typography
+   ============================================ */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-primary);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: var(--space-sm);
+  color: var(--color-primary-dark);
+}
+
+h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+}
+
+h3 {
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+}
+
+h4 {
+  font-size: clamp(1.125rem, 2.5vw, 1.5rem);
+}
+
+p {
+  margin-bottom: var(--space-sm);
+}
+
+a {
+  color: var(--color-primary-dark);
+  text-decoration: none;
+  transition: color var(--transition-fast);
+}
+
+a:hover,
+a:focus {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+/* Skip to main content link for accessibility */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-primary-dark);
+  color: white;
+  padding: var(--space-sm);
+  z-index: 100;
+  text-decoration: none;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ============================================
+   Layout Components
+   ============================================ */
+.container {
+  width: 100%;
+  max-width: var(--container-xl);
+  margin: 0 auto;
+  padding: 0 var(--space-sm);
+}
+
+.section {
+  padding: var(--space-xl) 0;
+}
+
+.section-alt {
+  background-color: var(--color-background-alt);
+}
+
+/* ============================================
+   Header & Navigation
+   ============================================ */
+.header {
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--space-sm) 0;
+  box-shadow: var(--shadow-md);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.header-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-sm);
+}
+
+.site-title {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: white;
+  margin: 0;
+  text-align: center;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-sm);
+}
+
+.nav-link {
+  color: white;
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  font-weight: 600;
+}
+
+.nav-link:hover,
+.nav-link:focus {
+  background-color: var(--color-primary-dark);
+  text-decoration: none;
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+.nav-link[aria-current="page"] {
+  background-color: var(--color-primary-dark);
+}
+
+/* ============================================
+   Hero Section
+   ============================================ */
+.hero {
+  position: relative;
+  height: 60vh;
+  min-height: 400px;
+  overflow: hidden;
+  background-color: var(--color-primary-light);
+}
+
+.hero-carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+/* Pure CSS carousel using animation */
+.carousel-item {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  animation: carousel-fade 15s infinite;
+}
+
+.carousel-item:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.carousel-item:nth-child(2) {
+  animation-delay: 3s;
+}
+
+.carousel-item:nth-child(3) {
+  animation-delay: 6s;
+}
+
+.carousel-item:nth-child(4) {
+  animation-delay: 9s;
+}
+
+.carousel-item:nth-child(5) {
+  animation-delay: 12s;
+}
+
+@keyframes carousel-fade {
+  0%, 20% {
+    opacity: 1;
+    z-index: 1;
+  }
+  20.01%, 100% {
+    opacity: 0;
+    z-index: 0;
+  }
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  max-width: 90%;
+  z-index: 2;
+}
+
+.hero-title {
+  color: white;
+  margin-bottom: var(--space-sm);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.hero-subtitle {
+  font-size: clamp(1rem, 2.5vw, 1.25rem);
+  margin-bottom: 0;
+}
+
+/* ============================================
+   Cards
+   ============================================ */
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.card {
+  background-color: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--space-lg);
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.card-icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-sm);
+  display: block;
+}
+
+.card-title {
+  color: var(--color-primary-dark);
+  margin-bottom: var(--space-sm);
+}
+
+.card-description {
+  color: var(--color-text-light);
+  margin-bottom: 0;
+}
+
+/* ============================================
+   Mission Section
+   ============================================ */
+.mission-section {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.mission-text {
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.8;
+  color: var(--color-text);
+}
+
+/* ============================================
+   Vision & Mission Two-Column Layout
+   ============================================ */
+.vision-mission-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.vision-mission-card {
+  background-color: white;
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.vision-mission-card h3 {
+  border-bottom: 3px solid var(--color-primary);
+  padding-bottom: var(--space-sm);
+  margin-bottom: var(--space-md);
+}
+
+/* ============================================
+   Gallery
+   ============================================ */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: var(--space-md);
+  margin-top: var(--space-lg);
+}
+
+.gallery-item {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  transition: transform var(--transition-normal);
+}
+
+.gallery-item:hover {
+  transform: scale(1.05);
+}
+
+.gallery-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ============================================
+   Adoption Grid
+   ============================================ */
+.adoption-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-top: var(--space-lg);
+}
+
+.pet-card {
+  background-color: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+  position: relative;
+}
+
+.pet-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.pet-image-wrapper {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+}
+
+.pet-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.pet-status {
+  position: absolute;
+  top: var(--space-sm);
+  right: var(--space-sm);
+  padding: var(--space-xs) var(--space-sm);
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+}
+
+.pet-status.available {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.pet-status.adopted {
+  background-color: var(--color-success);
+  color: white;
+}
+
+.pet-info {
+  padding: var(--space-md);
+}
+
+.pet-name {
+  margin-bottom: var(--space-xs);
+}
+
+.pet-details {
+  list-style: none;
+  margin: var(--space-sm) 0;
+}
+
+.pet-details li {
+  padding: var(--space-xs) 0;
+  color: var(--color-text-light);
+  display: flex;
+  gap: var(--space-xs);
+}
+
+.pet-details li::before {
+  content: "•";
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
+.pet-description {
+  color: var(--color-text-light);
+  font-size: 0.9375rem;
+  margin: var(--space-sm) 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: var(--space-sm) var(--space-lg);
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  text-align: center;
+  text-decoration: none;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--color-primary-dark);
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background-color: var(--color-secondary);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+  background-color: var(--color-primary-dark);
+}
+
+/* ============================================
+   Profile Page Specific Styles
+   ============================================ */
+.profile-hero {
+  background: linear-gradient(135deg, var(--color-primary-light), var(--color-secondary-light));
+  padding: var(--space-xl) 0;
+}
+
+.profile-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  align-items: center;
+}
+
+.profile-image-main {
+  width: 100%;
+  max-width: 400px;
+  aspect-ratio: 1 / 1;
+  border-radius: var(--radius-lg);
+  object-fit: cover;
+  box-shadow: var(--shadow-lg);
+}
+
+.profile-info {
+  flex: 1;
+  background-color: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  width: 100%;
+}
+
+.profile-name {
+  margin-bottom: var(--space-sm);
+  color: var(--color-primary-dark);
+}
+
+.profile-details {
+  list-style: none;
+  margin: var(--space-md) 0;
+}
+
+.profile-details li {
+  padding: var(--space-xs) 0;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+}
+
+.profile-details li:last-child {
+  border-bottom: none;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.detail-value {
+  color: var(--color-text-light);
+}
+
+.profile-description {
+  margin: var(--space-md) 0;
+  color: var(--color-text);
+  line-height: 1.8;
+}
+
+/* Profile carousel */
+.profile-carousel {
+  position: relative;
+  margin-top: var(--space-lg);
+  background-color: var(--color-background-alt);
+  padding: var(--space-lg) 0;
+}
+
+.profile-carousel-container {
+  position: relative;
+  height: 300px;
+  overflow: hidden;
+}
+
+.profile-carousel-item {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  animation: profile-carousel-fade 12s infinite;
+}
+
+.profile-carousel-item:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.profile-carousel-item:nth-child(2) {
+  animation-delay: 4s;
+}
+
+.profile-carousel-item:nth-child(3) {
+  animation-delay: 8s;
+}
+
+@keyframes profile-carousel-fade {
+  0%, 33.33% {
+    opacity: 1;
+    z-index: 1;
+  }
+  33.34%, 100% {
+    opacity: 0;
+    z-index: 0;
+  }
+}
+
+.profile-carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+}
+
+/* ============================================
+   Contact Form
+   ============================================ */
+.contact-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.contact-intro {
+  text-align: center;
+  margin-bottom: var(--space-xl);
+}
+
+.contact-form {
+  background-color: white;
+  padding: var(--space-lg);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  margin-bottom: var(--space-xl);
+}
+
+.form-group {
+  margin-bottom: var(--space-md);
+}
+
+.form-label {
+  display: block;
+  margin-bottom: var(--space-xs);
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: var(--space-sm);
+  border: 2px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-secondary);
+  font-size: 1rem;
+  transition: border-color var(--transition-fast);
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(255, 153, 102, 0.1);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+.form-required {
+  color: var(--color-primary-dark);
+}
+
+/* Social media section */
+.social-media {
+  background-color: var(--color-background-alt);
+  padding: var(--space-xl);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+
+.social-title {
+  margin-bottom: var(--space-md);
+}
+
+.social-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  list-style: none;
+}
+
+.social-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background-color: var(--color-primary);
+  color: white;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  transition: background-color var(--transition-fast), transform var(--transition-fast);
+  text-decoration: none;
+}
+
+.social-link:hover,
+.social-link:focus {
+  background-color: var(--color-primary-dark);
+  transform: scale(1.1);
+  text-decoration: none;
+}
+
+/* ============================================
+   Footer
+   ============================================ */
+.footer {
+  background-color: var(--color-primary-dark);
+  color: white;
+  padding: var(--space-xl) 0 var(--space-md);
+  margin-top: auto;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin-bottom: var(--space-lg);
+}
+
+.footer-section h3 {
+  color: white;
+  margin-bottom: var(--space-sm);
+  font-size: 1.25rem;
+}
+
+.footer-section p,
+.footer-section address {
+  font-style: normal;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.8;
+}
+
+.footer-links {
+  list-style: none;
+}
+
+.footer-links li {
+  margin-bottom: var(--space-xs);
+}
+
+.footer-links a {
+  color: rgba(255, 255, 255, 0.9);
+  transition: color var(--transition-fast);
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+  color: white;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: var(--space-md);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.875rem;
+}
+
+/* ============================================
+   Utility Classes
+   ============================================ */
+.text-center {
+  text-align: center;
+}
+
+.mt-lg {
+  margin-top: var(--space-lg);
+}
+
+.mb-lg {
+  margin-bottom: var(--space-lg);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ============================================
+   Media Queries - Mobile First Approach
+   ============================================ */
+
+/* Small devices (landscape phones, 480px and up) */
+@media (min-width: 480px) {
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .adoption-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (min-width: 768px) {
+  .header-container {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+  
+  .site-title {
+    text-align: left;
+  }
+  
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  /* Two-column layout for vision and mission */
+  .vision-mission-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .adoption-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .gallery-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .footer-content {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  
+  .profile-header {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  
+  .profile-image-main {
+    max-width: 350px;
+  }
+  
+  .profile-carousel-container {
+    height: 400px;
+  }
+}
+
+/* Large devices (desktops, 1024px and up) */
+@media (min-width: 1024px) {
+  .container {
+    padding: 0 var(--space-lg);
+  }
+  
+  .section {
+    padding: var(--space-xxl) 0;
+  }
+  
+  .cards-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .adoption-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .gallery-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  
+  .hero {
+    height: 70vh;
+  }
+  
+  .profile-carousel-container {
+    height: 500px;
+  }
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+@media print {
+  .header,
+  .footer,
+  .btn,
+  .social-media {
+    display: none;
+  }
+  
+  body {
+    color: black;
+    background: white;
+  }
+  
+  a {
+    color: black;
+    text-decoration: underline;
+  }
+}
