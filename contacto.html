@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Meta tags básicos -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta con Fundación Patitas Felices. Envíanos tus consultas sobre adopción, voluntariado o donaciones. Estamos aquí para ayudarte.">
+  <meta name="keywords" content="contacto, adopción mascotas, consultas, información, voluntariado">
+  <meta name="author" content="Fundación Patitas Felices">
+  
+  <!-- Título de la página -->
+  <title>Contacto - Fundación Patitas Felices</title>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Skip to main content link for accessibility -->
+  <a href="#main-content" class="skip-link">Saltar al contenido principal</a>
+  
+  <!-- Header with navigation -->
+  <header class="header" role="banner">
+    <div class="container header-container">
+      <h1 class="site-title">🐾 Fundación Patitas Felices</h1>
+      <nav role="navigation" aria-label="Navegación principal">
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Inicio</a></li>
+          <li><a href="adopciones.html" class="nav-link">Adopciones</a></li>
+          <li><a href="contacto.html" class="nav-link" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  
+  <!-- Main content -->
+  <main id="main-content" role="main">
+    
+    <!-- Contact page content -->
+    <section class="section">
+      <div class="contact-container">
+        
+        <!-- Page header -->
+        <div class="contact-intro">
+          <h2>Contáctanos</h2>
+          <p style="font-size: 1.125rem;">
+            ¿Tienes preguntas? ¿Quieres adoptar o ayudar? Estamos aquí para ti. 
+            Completa el formulario y te responderemos lo antes posible.
+          </p>
+        </div>
+        
+        <!-- Contact form -->
+        <form class="contact-form" action="#" method="post" aria-label="Formulario de contacto">
+          <h3 style="margin-bottom: var(--space-lg); color: var(--color-primary-dark);">
+            Envíanos un Mensaje
+          </h3>
+          
+          <!-- Name field -->
+          <div class="form-group">
+            <label for="name" class="form-label">
+              Nombre Completo <span class="form-required" aria-label="requerido">*</span>
+            </label>
+            <input 
+              type="text" 
+              id="name" 
+              name="name" 
+              class="form-input" 
+              required 
+              aria-required="true"
+              placeholder="Tu nombre completo"
+            >
+          </div>
+          
+          <!-- Email field -->
+          <div class="form-group">
+            <label for="email" class="form-label">
+              Correo Electrónico <span class="form-required" aria-label="requerido">*</span>
+            </label>
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              class="form-input" 
+              required 
+              aria-required="true"
+              placeholder="tu.email@ejemplo.com"
+            >
+          </div>
+          
+          <!-- Phone field -->
+          <div class="form-group">
+            <label for="phone" class="form-label">
+              Teléfono
+            </label>
+            <input 
+              type="tel" 
+              id="phone" 
+              name="phone" 
+              class="form-input"
+              placeholder="(123) 456-7890"
+              pattern="[0-9\s\(\)\-\+]+"
+              aria-describedby="phone-help"
+            >
+            <small id="phone-help" style="color: var(--color-text-light); font-size: 0.875rem;">
+              Opcional. Formato: (123) 456-7890
+            </small>
+          </div>
+          
+          <!-- Subject field -->
+          <div class="form-group">
+            <label for="subject" class="form-label">
+              Asunto <span class="form-required" aria-label="requerido">*</span>
+            </label>
+            <select 
+              id="subject" 
+              name="subject" 
+              class="form-select" 
+              required 
+              aria-required="true"
+            >
+              <option value="">Selecciona un asunto</option>
+              <option value="adopcion">Consulta sobre Adopción</option>
+              <option value="voluntariado">Quiero ser Voluntario</option>
+              <option value="donacion">Información sobre Donaciones</option>
+              <option value="perdido">Reportar Mascota Perdida</option>
+              <option value="rescate">Solicitar Rescate de Animal</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          
+          <!-- Message field -->
+          <div class="form-group">
+            <label for="message" class="form-label">
+              Mensaje <span class="form-required" aria-label="requerido">*</span>
+            </label>
+            <textarea 
+              id="message" 
+              name="message" 
+              class="form-textarea" 
+              required 
+              aria-required="true"
+              placeholder="Escribe tu mensaje aquí..."
+              rows="6"
+            ></textarea>
+          </div>
+          
+          <!-- Privacy policy checkbox -->
+          <div class="form-group">
+            <label style="display: flex; align-items: center; gap: var(--space-xs);">
+              <input 
+                type="checkbox" 
+                id="privacy" 
+                name="privacy" 
+                required 
+                aria-required="true"
+                style="width: auto; cursor: pointer;"
+              >
+              <span>
+                Acepto la <a href="#" style="text-decoration: underline;">política de privacidad</a> 
+                <span class="form-required" aria-label="requerido">*</span>
+              </span>
+            </label>
+          </div>
+          
+          <!-- Submit button -->
+          <button type="submit" class="btn" aria-label="Enviar formulario de contacto">
+            Enviar Mensaje
+          </button>
+          
+          <p style="margin-top: var(--space-md); color: var(--color-text-light); font-size: 0.875rem;">
+            <span class="form-required">*</span> Campos obligatorios
+          </p>
+        </form>
+        
+      </div>
+    </section>
+    
+    <!-- Social media section -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="social-media">
+          <h2 class="social-title">Síguenos en Redes Sociales</h2>
+          <p style="margin-bottom: var(--space-lg); color: var(--color-text-light);">
+            Mantente al día con nuestras historias de éxito, eventos y mascotas disponibles
+          </p>
+          
+          <ul class="social-links">
+            <li>
+              <a 
+                href="https://facebook.com" 
+                class="social-link" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Síguenos en Facebook"
+                title="Facebook"
+              >
+                <span aria-hidden="true">f</span>
+              </a>
+            </li>
+            <li>
+              <a 
+                href="https://twitter.com" 
+                class="social-link" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Síguenos en Twitter"
+                title="Twitter"
+              >
+                <span aria-hidden="true">𝕏</span>
+              </a>
+            </li>
+            <li>
+              <a 
+                href="https://instagram.com" 
+                class="social-link" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Síguenos en Instagram"
+                title="Instagram"
+              >
+                <span aria-hidden="true">📷</span>
+              </a>
+            </li>
+            <li>
+              <a 
+                href="https://youtube.com" 
+                class="social-link" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Síguenos en YouTube"
+                title="YouTube"
+              >
+                <span aria-hidden="true">▶</span>
+              </a>
+            </li>
+            <li>
+              <a 
+                href="https://tiktok.com" 
+                class="social-link" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                aria-label="Síguenos en TikTok"
+                title="TikTok"
+              >
+                <span aria-hidden="true">♪</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Contact information -->
+    <section class="section">
+      <div class="container">
+        <div class="cards-grid" style="max-width: 900px; margin: 0 auto;">
+          
+          <!-- Location card -->
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">📍</span>
+            <h3 class="card-title">Ubicación</h3>
+            <p class="card-description">
+              Calle Principal #123<br>
+              Centro, Ciudad<br>
+              CP 12345
+            </p>
+          </article>
+          
+          <!-- Hours card -->
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">🕐</span>
+            <h3 class="card-title">Horario</h3>
+            <p class="card-description">
+              Lunes a Viernes:<br>
+              9:00 AM - 6:00 PM<br>
+              Sábados: 10:00 AM - 2:00 PM
+            </p>
+          </article>
+          
+          <!-- Phone card -->
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">📞</span>
+            <h3 class="card-title">Teléfono</h3>
+            <p class="card-description">
+              Principal: (123) 456-7890<br>
+              Emergencias: (123) 456-7891<br>
+              WhatsApp: (123) 456-7892
+            </p>
+          </article>
+          
+          <!-- Email card -->
+          <article class="card">
+            <span class="card-icon" aria-hidden="true">✉️</span>
+            <h3 class="card-title">Email</h3>
+            <p class="card-description">
+              General: info@patitasfelices.org<br>
+              Adopciones: adopciones@patitasfelices.org<br>
+              Voluntariado: voluntarios@patitasfelices.org
+            </p>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+    
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-content">
+        
+        <!-- About section -->
+        <div class="footer-section">
+          <h3>Sobre Nosotros</h3>
+          <p>
+            Fundación Patitas Felices es una organización sin fines de lucro 
+            dedicada al rescate y adopción de animales abandonados. Desde 2015 
+            hemos ayudado a más de 1,500 animales a encontrar hogares amorosos.
+          </p>
+        </div>
+        
+        <!-- Contact section -->
+        <div class="footer-section">
+          <h3>Contacto</h3>
+          <address>
+            <p>📍 Calle Principal #123, Ciudad</p>
+            <p>📞 Teléfono: (123) 456-7890</p>
+            <p>✉️ Email: info@patitasfelices.org</p>
+            <p>🕐 Lun-Vie: 9:00 - 18:00</p>
+          </address>
+        </div>
+        
+        <!-- Quick links section -->
+        <div class="footer-section">
+          <h3>Enlaces Rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="adopciones.html">Adopciones</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+            <li><a href="#" aria-label="Política de privacidad">Política de Privacidad</a></li>
+            <li><a href="#" aria-label="Términos y condiciones">Términos y Condiciones</a></li>
+          </ul>
+        </div>
+        
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2024 Fundación Patitas Felices. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+  
+</body>
+</html>
